@@ -1,49 +1,47 @@
-# Streaks
+# Momentum
 
-Minimal SwiftUI app for building healthy habits. Track progress, create new habits, and tweak reminders plus basic settings from a clean interface.
+A fully redesigned SwiftUI experience for tracking routines. The app keeps the original functionality—habit tracking, creation, and settings management—but introduces a new visual language, typography, and layout to feel like an entirely different product.
 
-## Features
+## Highlights
 
-- Habit list with progress indicator and visual dot grid.
-- Modal habit creation with custom color, icon, and reminder schedule.
-- Settings screen with shortcuts to system settings, themes, archive, and Face ID & Passcode.
+- **Momentum Dashboard**: Gradient hero card, metric pills, and rich habit tiles with linear progress plus dot grids.
+- **Floating Creation Flow**: “Design Habit” screen with section cards, color palette, icon picker, and adaptive weekday controls.
+- **Control Center**: Card-based settings with segmented pickers, action grids, and revamped Face ID panel.
+- **Face ID Hub**: Status card, passcode stepper, quick actions, and a dedicated “Danger Zone” for destructive tasks.
 
 ## Requirements
 
-- macOS 15.0 (Sequoia) or newer.
-- Xcode 16 / Swift 5.10.
-- Target platform: iOS 17+.
+- macOS 15.0 (Sequoia) or newer  
+- Xcode 16 / Swift 5.10  
+- Target: iOS 17+
 
-## Quick Start
+## Getting Started
 
-1. Open the project:
-   ```bash
-   open Streaks.xcodeproj
-   ```
-2. Select the `Streaks` scheme and a device (simulator or real).
-3. Build and run (`⌘R`).
-
-## Project Structure
-
-```
-Streaks/
-├── Assets.xcassets/      # colors and app icons
-├── ContentView.swift     # TabView with Habits and Settings tabs
-├── Habit.swift           # Habit model + sample data
-├── HabitRowView.swift    # habit card + HabitDotGrid
-├── NewHabitView.swift    # habit creation form
-├── FaceID.swift          # Face ID & Passcode screen
-├── StreaksApp.swift      # app entry point
-└── ...                   # Xcode support files
+```bash
+open Momentum.xcodeproj
 ```
 
-## Future Ideas
+1. Choose the `Momentum` scheme and desired device/simulator.  
+2. Build & run with `⌘R`.  
+3. Add habits via the floating button to explore the new visuals.
 
-- Persist habits with CoreData/SwiftData.
-- Add custom icon picker and notification handling.
-- Replace placeholder settings actions with real flows.
+## Key Files
+
+- `MomentumApp.swift` – app entry point  
+- `ContentView.swift` – tab scaffolding + Momentum dashboard + Control Center  
+- `Habit.swift` – habit model and sample data  
+- `HabitRowView.swift` – gradient habit cards and dot grid component  
+- `NewHabitView.swift` – “Design Habit” creation flow with reusable section/flow layouts  
+- `FaceID.swift` – modernized biometrics settings screen
+
+## Roadmap Ideas
+
+- Persist data with CoreData/SwiftData  
+- Expand notification scheduling  
+- Ship real import/export + feedback flows  
+- Add theming presets and typography controls
 
 ## License
 
-No license is included. Add one if you plan to distribute the project.
+Not licensed. Add your preferred license before distributing.
 
